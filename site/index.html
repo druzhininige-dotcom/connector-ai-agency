@@ -1,0 +1,1047 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="favicon.png" type="image/png">
+<meta name="description" content="ИИ-агент для мебельных салонов, автосервисов, клиник и юрфирм: отвечает клиентам 24/7 по вашему прайсу в MAX, Telegram и на сайте, записывает на замер, создаёт сделку в CRM. Пилот — 60 000 ₽ за 10 рабочих дней.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CONNECTOR — АГЕНТ">
+<meta property="og:title" content="CONNECTOR — АГЕНТ: ИИ-агент для бизнеса за 10 рабочих дней">
+<meta property="og:description" content="Отвечает клиентам 24/7 по вашему прайсу, записывает на замер, создаёт сделку в CRM. Каждый пункт можно проверить на демо-стенде.">
+<meta property="og:image" content="https://109.107.181.173.nip.io/demo/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://109.107.181.173.nip.io/demo/">
+<meta name="twitter:card" content="summary_large_image">
+<title>CONNECTOR — АГЕНТ: ИИ-агент для бизнеса за 10 рабочих дней</title>
+<style>
+html{scroll-padding-top:78px}
+:root{
+  --ink:#16202b; --muted:#5b6b7c; --line:#dde3ea; --bg:#f4f6f9; --card:#ffffff;
+  --accent:#1a4f8b; --accent2:#0f7b6c; --soft:#eaf1f9;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header.top{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
+.logo{display:flex;align-items:center;gap:9px;font-weight:700;letter-spacing:-.2px;white-space:nowrap}
+.logo .lb{display:inline-flex;align-items:center;line-height:0}
+  .logo img{flex:none;height:30px;width:auto;display:block}
+.logo b{font-weight:800}
+.logo em{font-style:normal;color:var(--accent)}
+nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-size:15px}
+nav a:hover{color:var(--accent)}
+.btn{display:inline-block;background:var(--accent);color:#fff;border:0;border-radius:10px;padding:12px 20px;font:600 16px/1 inherit;cursor:pointer;text-decoration:none}
+.btn:hover{background:#143f70}
+.btn.ghost{background:#fff;color:var(--accent);border:1px solid var(--line)}
+.btn.sm{padding:9px 14px;font-size:14px;border-radius:8px}
+.hero{padding:64px 0 44px;background:linear-gradient(180deg,#fff 0%, var(--bg) 100%)}
+.hero h1{font-size:40px;line-height:1.15;margin:0 0 16px;letter-spacing:-.6px}
+.hero p.lead{font-size:19px;color:var(--muted);max-width:720px;margin:0 0 26px}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+.hero .facts{display:flex;gap:28px;flex-wrap:wrap;margin-top:34px}
+.fact b{display:block;font-size:24px}
+.fact span{color:var(--muted);font-size:14px}
+section{padding:48px 0}
+h2{font-size:28px;margin:0 0 8px;letter-spacing:-.3px}
+.sub{color:var(--muted);margin:0 0 26px}
+.grid{display:grid;gap:16px}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.g2{grid-template-columns:1.05fr .95fr}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.card h3{margin:0 0 8px;font-size:18px}
+.card p{margin:0;color:var(--muted);font-size:15px}
+.card ul{margin:10px 0 0 18px;padding:0;color:var(--muted);font-size:15px}
+.price{border-top:4px solid var(--accent)}
+.price .num{font-size:26px;font-weight:700;margin:6px 0 4px}
+.price .per{font-size:14px;color:var(--muted)}
+.price .name{font-weight:600;font-size:17px}
+.price.alt{border-top-color:var(--accent2)}
+.badge{display:inline-block;background:var(--soft);color:var(--accent);font-size:12px;font-weight:600;border-radius:20px;padding:3px 10px;margin-bottom:10px}
+.linkbtn{display:inline-block;margin-top:12px;background:none;border:0;padding:0;color:var(--accent);font:600 15px/1.2 inherit;cursor:pointer}
+.linkbtn:hover{text-decoration:underline}
+.calc{display:grid;grid-template-columns:1.1fr .9fr;gap:22px}
+.calc label{display:flex;gap:10px;align-items:flex-start;padding:9px 0;border-bottom:1px solid #eef2f6;cursor:pointer}
+.calc input[type=checkbox]{width:18px;height:18px;margin-top:2px;accent-color:var(--accent)}
+.calc .sum{background:var(--soft);border-radius:12px;padding:22px}
+.calc .sum .big{font-size:32px;font-weight:700;letter-spacing:-.5px}
+.calc .sum small{color:var(--muted)}
+.chat{background:#fff;border:1px solid var(--line);border-radius:14px;display:flex;flex-direction:column;height:470px;overflow:hidden}
+.chat .head{background:var(--soft);padding:12px 16px;border-bottom:1px solid var(--line);font-weight:600;display:flex;align-items:center;gap:8px}
+.dot{width:9px;height:9px;border-radius:50%;background:#2eaa6f;display:inline-block}
+.chat .log{flex:1;overflow-y:auto;padding:16px;display:flex;flex-direction:column;gap:10px}
+.msg{max-width:82%;padding:10px 13px;border-radius:12px;font-size:15px;white-space:pre-wrap}
+.msg.bot{background:#eef2f7;align-self:flex-start;border-top-left-radius:4px}
+.msg.me{background:var(--accent);color:#fff;align-self:flex-end;border-top-right-radius:4px}
+.msg.err{background:#fdecec;color:#8a2020;align-self:flex-start}
+.chat .quick{display:flex;gap:8px;flex-wrap:wrap;padding:0 16px 10px}
+.chip{border:1px solid var(--line);background:#fff;border-radius:20px;padding:6px 12px;font-size:13px;cursor:pointer;color:var(--accent)}
+.chat form{display:flex;gap:8px;border-top:1px solid var(--line);padding:10px}
+.chat input[type=text]{flex:1;border:1px solid var(--line);border-radius:9px;padding:10px 12px;font-size:15px}
+.leadform{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.leadform input,.leadform textarea,.field{border:1px solid var(--line);border-radius:9px;padding:11px 12px;font-size:15px;font-family:inherit;width:100%}
+.leadform textarea{grid-column:1/-1;min-height:86px;resize:vertical}
+.leadform .row{grid-column:1/-1;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.note{font-size:13px;color:var(--muted)}
+.ok{background:#e9f6ef;border:1px solid #bfe3cf;border-radius:10px;padding:14px 16px;grid-column:1/-1}
+footer{border-top:1px solid var(--line);background:#fff;padding:28px 0;color:var(--muted);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+
+/* ---- блок «Проверьте каждый пункт сами» ---- */
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 18px}
+.tab{border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:22px;padding:9px 16px;font:600 14px/1.2 inherit;cursor:pointer;white-space:nowrap}
+.tab:hover{border-color:var(--accent);color:var(--accent)}
+.tab.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.pane{display:none}
+.pane.on{display:block}
+.pre{background:#0f1a24;color:#d7e3ef;border-radius:10px;padding:14px 16px;font:13px/1.55 ui-monospace,Consolas,"Courier New",monospace;white-space:pre-wrap;margin:0}
+.pre.light{background:#f3f6fa;color:var(--ink);border:1px solid var(--line)}
+.slots{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 16px}
+.slot{border:1px solid var(--line);background:#fff;border-radius:9px;padding:9px 12px;font:600 14px/1.2 inherit;cursor:pointer;color:var(--ink)}
+.slot:hover{border-color:var(--accent);color:var(--accent)}
+.slot.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.slot:disabled{opacity:.45;text-decoration:line-through;cursor:default}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.frow .full{grid-column:1/-1}
+.ptbl{width:100%;border-collapse:collapse}
+.ptbl td{padding:8px 6px;border-bottom:1px solid #eef2f6;vertical-align:middle;font-size:15px}
+.ptbl td:first-child{width:52%;color:var(--muted)}
+.ptbl input{width:100%;border:1px solid var(--line);border-radius:8px;padding:9px 11px;font:inherit;font-size:15px}
+.chansw{display:flex;gap:8px;margin:0 0 12px}
+.skin{border:1px solid var(--line);border-radius:14px;background:#fff;padding:14px;max-width:560px}
+.skin .sh{font-weight:600;font-size:14px;color:var(--muted);margin-bottom:10px;display:flex;align-items:center;gap:7px}
+.skin .sl{display:flex;flex-direction:column;gap:8px}
+.skin .b{max-width:84%;padding:9px 12px;border-radius:13px;font-size:14.5px}
+.skin.max .b.them{background:#eef4ff;align-self:flex-start}
+.skin.max .b.us{background:#2e7cf6;color:#fff;align-self:flex-end}
+.skin.tg .b.them{background:#e9eef4;align-self:flex-start}
+.skin.tg .b.us{background:#c8e2fb;align-self:flex-end}
+.skin.site .b.them{background:#e9f0f7;color:#16202b;align-self:flex-start}
+.skin.site .b.us{background:#1a4f8b;color:#fff;align-self:flex-end}
+
+.consent{grid-column:1/-1;display:flex;gap:9px;align-items:flex-start;font-size:13.5px;color:var(--muted);line-height:1.45;margin:2px 0 4px}
+.consent input{flex:none;width:17px;height:17px;margin:2px 0 0;padding:0;accent-color:var(--accent)}
+.faq details{margin:0 0 10px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:0 18px}
+.faq summary{cursor:pointer;font-weight:600;padding:15px 28px 15px 0;list-style:none;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"+";position:absolute;right:2px;top:11px;font-size:22px;font-weight:400;color:var(--accent)}
+.faq details[open] summary:after{content:"–"}
+.faq details p{margin:0 0 15px;color:var(--muted)}
+.story{margin:0;padding-left:22px}
+.story li{margin:0 0 10px}
+.cbig{font-size:30px;font-weight:800;letter-spacing:-.5px;margin:6px 0 4px}
+.fill{background:#fff7d6;border-bottom:1px dashed #c9a227;padding:0 4px;border-radius:3px}
+.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media (max-width:900px){.contact-grid{grid-template-columns:1fr}}
+
+@media (max-width:900px){
+  .g3,.g4,.g2,.calc{grid-template-columns:1fr}
+  .hero h1{font-size:30px}
+  nav{display:none}
+  .leadform,.frow{grid-template-columns:1fr}
+}
+@media (max-width:520px){
+  header.top .btn.sm{display:none}
+  .logo span{font-size:15px}
+  .hero{padding:34px 0 26px}
+  .hero h1{font-size:26px}
+  h2{font-size:23px}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <div class="logo">
+    <span class="lb"><img src="mark-v2.png" alt="Connector" height="26"></span>
+    <span><b>CONNECTOR</b> <em>— АГЕНТ</em></span>
+  </div>
+  <nav>
+    <a href="#scen">Что умеет</a><a href="#get">Что получаете</a>
+    <a href="#price">Цены</a><a href="#demo">Проверить в деле</a><a href="#faq">Вопросы</a>
+  </nav>
+  <a class="btn sm" href="#lead-form">Оставить заявку</a>
+</div></header>
+
+<div class="hero"><div class="wrap">
+  <span class="badge">Для мебельных салонов, окон и дверей, автосервисов, клиник, юр- и бухфирм</span>
+  <h1>ИИ-агент отвечает клиентам,<br>собирает заявки и передаёт менеджеру</h1>
+  <p class="lead">Ставим агента из готовых модулей — MAX, Telegram, сайт.
+  Не нейросеть ради нейросети: агент знает ваш прайс и сроки, ведёт клиента до заявки и пишет в таблицу. Пилот — за 10 рабочих дней.</p>
+  <div class="cta">
+    <a class="btn" href="#demo">Проверить каждый пункт в деле</a>
+    <a class="btn ghost" href="#price">Посмотреть цены</a>
+  </div>
+  <div class="facts">
+    <div class="fact"><b>10 дней</b><span>пилот одного сценария</span></div>
+    <div class="fact"><b>60 000 ₽</b><span>пилот «под ключ»</span></div>
+    <div class="fact"><b>10 000 ₽/мес</b><span>сопровождение</span></div>
+  </div>
+</div></div>
+
+<section id="scen"><div class="wrap">
+  <h2>Что делает агент</h2>
+  <p class="sub">Десять сценариев, которые собираются из готовых модулей. Берём один — остальные добавляются по мере необходимости. Каждый пункт можно проверить в деле прямо на этой странице.</p>
+  <div class="grid g3">
+    <div class="card"><h3>1. Ответы по прайсу и наличию</h3><p>Клиент спрашивает цену, сроки, что есть в наличии — агент отвечает по вашей таблице и не выдумывает.</p>
+      <button class="linkbtn" data-tab="1">Проверить в деле →</button></div>
+    <div class="card"><h3>2. Запись на замер или услугу</h3><p>Предлагает удобное время, фиксирует адрес и телефон, присылает подтверждение клиенту.</p>
+      <button class="linkbtn" data-tab="2">Проверить в деле →</button></div>
+    <div class="card"><h3>3. Сбор заявки менеджеру</h3><p>Уточняет детали (размеры, модель, задачу) и передаёт готовую заявку в таблицу или чат менеджера.</p>
+      <button class="linkbtn" data-tab="3">Проверить в деле →</button></div>
+    <div class="card"><h3>4. Напоминания и сводка за день</h3><p>Напоминает клиенту о замере, а владельцу присылает короткую сводку: сколько диалогов, заявок, что чаще спрашивали.</p>
+      <button class="linkbtn" data-tab="4">Проверить в деле →</button></div>
+    <div class="card"><h3>5. Работа в MAX, Telegram и на сайте</h3><p>Один агент — несколько каналов: MAX, Telegram и чат на сайте. Где вам удобнее общаться с клиентами, там и работает.</p>
+      <button class="linkbtn" data-tab="5">Проверить в деле →</button></div>
+    <div class="card"><h3>6. Прайс из вашей таблицы</h3><p>Загрузили прайс — агент обновляет ответы сам. Цены меняются в таблице, а не в коде.</p>
+      <button class="linkbtn" data-tab="6">Проверить в деле →</button></div>
+    <div class="card"><h3>7. Заявка сразу в CRM</h3><p>Клиент оставил заявку — агент сам создаёт сделку в amoCRM или Битрикс24: имя, контакт, что нужно, сумма. Менеджеру не надо заводить её руками.</p>
+      <button class="linkbtn" data-tab="7">Проверить в деле →</button></div>
+    <div class="card"><h3>8. База знаний из документов и сайта</h3><p>Загрузили прайс, регламент или текст со своего сайта — агент отвечает по ним и показывает, откуда взят ответ.</p>
+      <button class="linkbtn" data-tab="8">Проверить в деле →</button></div>
+    <div class="card"><h3>9. Возврат старых клиентов</h3><p>Агент находит тех, кто покупал давно, и пишет каждому лично под ваш прайс — с поводом вернуться и без спама.</p>
+      <button class="linkbtn" data-tab="9">Проверить в деле →</button></div>
+    <div class="card"><h3>10. Голосовой модуль</h3><p>Пропущенный звонок не теряется: голосовой агент отвечает, записывает на замер и говорит, сколько стоила минута.</p>
+      <button class="linkbtn" data-tab="10">Проверить в деле →</button></div>
+  </div>
+</div></section>
+
+<section id="get" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)"><div class="wrap">
+  <h2>Что вы получаете на руки</h2>
+  <p class="sub">Не «доступ к сервису», а рабочий инструмент в ваших руках.</p>
+  <div class="grid g3">
+    <div class="card"><h3>Агент в вашем чате</h3><p>Подключён к Telegram, MAX или к виджету на сайте, отвечает по вашему прайсу.</p></div>
+    <div class="card"><h3>Таблица заявок</h3><p>Каждая заявка: имя, контакт, что спросили, ссылка на диалог. Выгрузка в Excel.</p></div>
+    <div class="card"><h3>Тексты и шаблоны</h3><p>Готовые ответы на частые вопросы и шаблон коммерческого предложения под ваш прайс.</p></div>
+    <div class="card"><h3>Инструкция на одну страницу</h3><p>Как поправить цену, где посмотреть заявки, что делать, если агент чего-то не знает.</p></div>
+    <div class="card"><h3>Отчёт за месяц</h3><p>Сколько диалогов, сколько заявок, какие вопросы задают чаще всего.</p></div>
+    <div class="card"><h3>Сопровождение</h3><p>Правки прайса, доработка ответов, новые сценарии — по вашему запросу.</p></div>
+  </div>
+</div></section>
+
+<section id="price"><div class="wrap">
+  <h2>Цены</h2>
+  <p class="sub">Рыночный коридор в РФ: пилот 49 000–150 000 ₽, проект 150 000–330 000 ₽. Мы дешевле, потому что собираем из готовых модулей.</p>
+  <div class="grid g4">
+    <div class="card price">
+      <div class="name">Диагностика</div>
+      <div class="num">15 000 ₽</div>
+      <div class="per">2 часа · карта процессов и ТЗ</div>
+      <ul><li>разбор ваших обращений</li><li>список сценариев</li><li>что даст быстрее всего</li></ul>
+    </div>
+    <div class="card price alt">
+      <div class="name">Пилот</div>
+      <div class="num">60 000 ₽</div>
+      <div class="per">один сценарий · 10 рабочих дней</div>
+      <ul><li>агент работает на реальных обращениях</li><li>таблица заявок</li><li>инструкция</li></ul>
+    </div>
+    <div class="card price">
+      <div class="name">Проект</div>
+      <div class="num">120 000–250 000 ₽</div>
+      <div class="per">до 4 недель · несколько сценариев</div>
+      <ul><li>2–5 сценариев</li><li>несколько каналов</li><li>связка с таблицей/CRM</li></ul>
+    </div>
+    <div class="card price alt">
+      <div class="name">Сопровождение</div>
+      <div class="num">10 000 ₽/мес</div>
+      <div class="per">после запуска</div>
+      <ul><li>правки прайса и ответов</li><li>новые сценарии</li><li>отчёт раз в месяц</li></ul>
+    </div>
+  </div>
+</div></section>
+
+<section id="calc"><div class="wrap">
+  <h2>Сколько будет стоить ваш случай</h2>
+  <p class="sub">Отметьте сценарии — увидите ориентир. Точная сумма — после диагностики.</p>
+  <div class="card"><div class="calc">
+    <div>
+      <label><input type="checkbox" class="sc" value="Ответы по прайсу и наличию"><span>Ответы по прайсу, наличию и срокам</span></label>
+      <label><input type="checkbox" class="sc" value="Запись на замер или услугу"><span>Запись на замер или услугу</span></label>
+      <label><input type="checkbox" class="sc" value="Сбор заявки менеджеру"><span>Сбор заявки и передача менеджеру</span></label>
+      <label><input type="checkbox" class="sc" value="Напоминания и сводка"><span>Напоминания клиенту и сводка за день</span></label>
+      <label><input type="checkbox" class="sc" value="Каналы MAX/Telegram/сайт"><span>Работа в MAX, Telegram и на сайте</span></label>
+      <label><input type="checkbox" class="sc" value="Прайс из таблицы"><span>Прайс из вашей таблицы</span></label>
+      <label><input type="checkbox" class="sc" value="Заявка в CRM"><span>Заявка сразу в CRM (amoCRM / Битрикс24)</span></label>
+      <label><input type="checkbox" class="sc" value="База знаний"><span>База знаний из документов и сайта</span></label>
+      <label><input type="checkbox" class="sc" value="Возврат клиентов"><span>Возврат старых клиентов</span></label>
+      <label><input type="checkbox" class="sc" value="Голосовой модуль"><span>Голосовой модуль (от 1,5 ₽/мин)</span></label>
+    </div>
+    <div class="sum">
+      <div class="note">Выбрано сценариев: <b id="cnt">0</b></div>
+      <div class="big" id="total">—</div>
+      <div id="detail" class="note">Отметьте сценарии слева</div>
+      <hr style="border:0;border-top:1px solid #cfe0f0;margin:14px 0">
+      <div class="note">Формула: 60 000 ₽ за первый сценарий + 45 000 ₽ за каждый следующий.<br>
+      Сопровождение: 10 000 ₽ в месяц (не входит в сумму).</div>
+    </div>
+  </div></div>
+</div></section>
+
+<section id="payback" style="background:#fff;border-top:1px solid var(--line)"><div class="wrap">
+  <h2>За сколько окупится</h2>
+  <p class="sub">Подставьте свои числа — увидите, через сколько дней агент вернёт вложенное. Все допущения написаны рядом, формула — в итоговой карточке.</p>
+  <div class="grid g2">
+    <div class="card">
+      <table class="ptbl">
+        <tr><td>Обращений в месяц: звонки, чаты, сообщения</td><td><input id="pb-a" inputmode="numeric" value="100" autocomplete="off"></td></tr>
+        <tr><td>Средний чек, ₽</td><td><input id="pb-c" inputmode="numeric" value="45000" autocomplete="off"></td></tr>
+        <tr><td>Обращений, на которые не ответили вовремя (вечер, выходные, завал), %</td><td><input id="pb-x" inputmode="numeric" value="30" autocomplete="off"></td></tr>
+        <tr><td>Из них агент доведёт до заявки, %</td><td><input id="pb-y" inputmode="numeric" value="30" autocomplete="off"></td></tr>
+        <tr><td>Маржа в чеке, %</td><td><input id="pb-m" inputmode="numeric" value="40" autocomplete="off"></td></tr>
+      </table>
+      <p class="note" style="margin-top:12px">Расход в месяц: 10 000 ₽ сопровождение + 60 000 ₽ пилот, разложенный на 12 месяцев = 15 000 ₽/мес.</p>
+      <p class="note">Допущения: агент работает круглосуточно и отвечает на те обращения, которые сейчас теряются; доля возвращённых — консервативная оценка, не гарантия результата. Значения по умолчанию — пример для мебельного салона: замените на свои.</p>
+    </div>
+    <div class="card" style="background:var(--soft);border-color:#cfe0f0">
+      <h3 style="margin-top:0">Результат</h3>
+      <div class="note">Возвращённых заявок в месяц: <b id="pb-leads">—</b></div>
+      <div class="cbig" id="pb-profit">—</div>
+      <div class="note" id="pb-when">—</div>
+      <hr style="border:0;border-top:1px solid #cfe0f0;margin:14px 0">
+      <div class="note" id="pb-formula">Формула: заявки = обращения × % неотвеченных × % доведённых; прибыль = заявки × чек × маржа; окупаемость = 15 000 ₽ ÷ прибыль × 30 дней.</div>
+    </div>
+  </div>
+</div></section>
+
+<section id="demo" style="background:#fff;border-top:1px solid var(--line)"><div class="wrap">
+  <h2>Проверьте каждый пункт сами</h2>
+  <p class="sub">Это настоящий агент, а не картинка. Выберите пункт — и сделайте то же, что сделал бы ваш клиент: спросите цену, запишитесь на замер, отправьте заявку, посмотрите сводку, поменяйте цену в прайсе.</p>
+
+  <div class="tabs" id="tabs">
+    <button class="tab on" data-tab="1">1. Ответы по прайсу</button>
+    <button class="tab" data-tab="2">2. Запись на замер</button>
+    <button class="tab" data-tab="3">3. Заявка менеджеру</button>
+    <button class="tab" data-tab="4">4. Сводка за день</button>
+    <button class="tab" data-tab="5">5. MAX · Telegram · сайт</button>
+    <button class="tab" data-tab="6">6. Прайс из таблицы</button>
+    <button class="tab" data-tab="7">7. CRM: заявка → сделка</button>
+    <button class="tab" data-tab="8">8. База знаний</button>
+    <button class="tab" data-tab="9">9. Возврат клиентов</button>
+    <button class="tab" data-tab="10">10. Голосовой модуль</button>
+  </div>
+
+  <!-- 1. Ответы по прайсу и наличию -->
+  <div class="pane on" data-pane="1">
+    <div class="grid g2">
+      <div class="chat">
+        <div class="head"><span class="dot"></span> Агент «Демо Кухни» · онлайн</div>
+        <div class="log" id="log">
+          <div class="msg bot">Здравствуйте! Я агент мебельного салона «Демо Кухни». Подскажу цены, сроки и наличие, запишу на замер. Что вас интересует?</div>
+        </div>
+        <div class="quick">
+          <button class="chip" data-q="Сколько стоит кухня 3 метра?">Сколько стоит кухня 3 метра?</button>
+          <button class="chip" data-q="Какие сроки изготовления?">Какие сроки?</button>
+          <button class="chip" data-q="Что есть в наличии?">Что в наличии?</button>
+        </div>
+        <form id="chat-form" autocomplete="off">
+          <input type="text" id="chat-in" placeholder="Напишите вопрос…" maxlength="400">
+          <button class="btn sm" type="submit">Отправить</button>
+        </form>
+      </div>
+      <div class="card">
+        <h3>Что здесь проверяется</h3>
+        <ul>
+          <li>агент отвечает числами из прайса: кухня — от 45 000 ₽ за погонный метр, значит 3 метра — от 135 000 ₽;</li>
+          <li>про сроки, замер и наличие говорит то, что записано в прайсе;</li>
+          <li>если спросить то, чего в прайсе нет, — не выдумывает, а зовёт менеджера.</li>
+        </ul>
+        <p class="note" style="margin-top:12px">Хотите убедиться, что ответы идут из таблицы? Поменяйте цену в пункте 6 — и спросите снова.</p>
+        <p style="margin-top:14px"><button class="linkbtn" data-tab="6" style="margin-top:0">Перейти к прайсу →</button></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. Запись на замер или услугу -->
+  <div class="pane" data-pane="2">
+    <div class="grid g2">
+      <div class="card">
+        <h3>Запись на бесплатный замер</h3>
+        <p class="note" style="margin-bottom:6px">Свободное время на ближайшие 3 дня. Нажмите на слот, заполните поля — агент подтвердит запись.</p>
+        <div class="slots" id="slots"><span class="note">Загружаем время…</span></div>
+        <form id="bookform" autocomplete="off">
+          <div class="frow">
+            <input class="field" id="b-name" placeholder="Имя" maxlength="80" required>
+            <input class="field" id="b-phone" placeholder="Телефон" maxlength="60" required>
+            <input class="field full" id="b-addr" placeholder="Адрес замера (город, улица, дом)" maxlength="200">
+            <label class="consent"><input type="checkbox" required> <span>Согласен на обработку персональных данных — <a href="politika.html" target="_blank" rel="noopener">политика конфиденциальности</a></span></label>
+            <div class="full"><button class="btn" type="submit">Записаться на замер</button></div>
+          </div>
+        </form>
+        <div id="b-status" class="note" style="margin-top:10px"></div>
+      </div>
+      <div class="card">
+        <h3>Что получит клиент</h3>
+        <p class="note" style="margin-bottom:10px">Подтверждение уходит клиенту в его канал (MAX, Telegram или чат на сайте) — вот текст:</p>
+        <pre class="pre" id="b-confirm">После записи здесь появится сообщение, которое агент отправит клиенту.</pre>
+        <p class="note" style="margin-top:12px">Занятое время пропадает из списка: запись настоящая и хранится на сервере.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 3. Сбор заявки менеджеру -->
+  <div class="pane" data-pane="3">
+    <div class="grid g2">
+      <div class="card" id="lead-form">
+        <h3>Заявка на внедрение</h3>
+        <p class="note" style="margin-bottom:14px">Заявка попадёт в таблицу заявок — так же, как это работает у клиента.</p>
+        <form class="leadform" id="leadform" autocomplete="off">
+          <input type="text" name="name" id="l-name" placeholder="Как вас зовут" required maxlength="80">
+          <input type="text" name="contact" id="l-contact" placeholder="Телефон или Telegram" required maxlength="80">
+          <textarea name="text" id="l-text" placeholder="Что нужно: ниша, откуда пишут клиенты, какой вопрос чаще всего задают" maxlength="600"></textarea>
+          <label class="consent"><input type="checkbox" required> <span>Согласен на обработку персональных данных — <a href="politika.html" target="_blank" rel="noopener">политика конфиденциальности</a></span></label>
+          <div class="row">
+            <button class="btn" type="submit">Отправить заявку</button>
+            <a class="btn ghost" href="zayavki" target="_blank" rel="noopener">Открыть таблицу заявок</a>
+          </div>
+          <div id="lead-status" class="note"></div>
+        </form>
+      </div>
+      <div class="card">
+        <h3>Что видит менеджер</h3>
+        <p class="note" style="margin-bottom:10px">Карточка приходит менеджеру в чат и ложится в таблицу заявок. Отправьте заявку — и она появится здесь.</p>
+        <pre class="pre" id="manager-card">Карточка заявки появится после отправки формы.</pre>
+      </div>
+    </div>
+  </div>
+
+  <!-- 4. Напоминания и сводка за день -->
+  <div class="pane" data-pane="4">
+    <div class="grid g2">
+      <div class="card">
+        <h3>Сводка владельцу за сегодня</h3>
+        <p class="note" style="margin-bottom:12px">Считается по вашим же диалогам, заявкам и записям — нажмите и посмотрите.</p>
+        <button class="btn" id="d-btn" type="button">Показать сводку за сегодня</button>
+        <pre class="pre" id="digest" style="margin-top:14px">Нажмите кнопку — сводка появится здесь.</pre>
+      </div>
+      <div class="card">
+        <h3>Напоминание клиенту перед замером</h3>
+        <p class="note" style="margin-bottom:10px">Утром накануне замера агент пишет клиенту сам:</p>
+        <pre class="pre light" id="reminder">Запишитесь на замер в пункте 2 — здесь появится текст напоминания.</pre>
+        <p class="note" style="margin-top:12px">Сводка и напоминание формируются по реальным данным стенда за сегодня.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 5. MAX, Telegram, сайт -->
+  <div class="pane" data-pane="5">
+    <div class="card">
+      <h3>Один агент и один прайс — три канала</h3>
+      <p class="note" style="margin-bottom:12px">Ответы одинаковые: агент один, каналы разные. Вот как выглядит одна и та же переписка в каждом канале.</p>
+      <div class="chansw" id="chansw">
+        <button class="tab on" data-ch="max">MAX</button>
+        <button class="tab" data-ch="tg">Telegram</button>
+        <button class="tab" data-ch="site">Сайт</button>
+      </div>
+      <div class="skin max" id="skin"><div class="sh"><span class="dot"></span> <span id="skin-name">MAX · агент «Демо Кухни»</span></div><div class="sl" id="skin-log"></div></div>
+      <p class="note" style="margin-top:12px">В пилот включаем один канал — остальные добавляются так же, потому что сценарий и прайс общие. WhatsApp в России ограничен с 2026 года, поэтому его в оффере не используем.</p>
+    </div>
+  </div>
+
+  <!-- 6. Прайс из вашей таблицы -->
+  <div class="pane" data-pane="6">
+    <div class="grid g2">
+      <div class="card">
+        <h3>Ваша таблица прайса</h3>
+        <p class="note" style="margin-bottom:10px">Измените любую строку и нажмите «Сохранить». Агент сразу начнёт отвечать по новым цифрам — код не трогаем.</p>
+        <table class="ptbl">
+          <tr><td>Кухня на заказ, ₽ за погонный метр</td><td><input id="p-kuhnya" inputmode="numeric" value="45000"></td></tr>
+          <tr><td>Шкаф-купе, ₽ от</td><td><input id="p-shkaf" inputmode="numeric" value="18000"></td></tr>
+          <tr><td>Столешница из кварца, ₽ за пог. метр</td><td><input id="p-stol" inputmode="numeric" value="9000"></td></tr>
+          <tr><td>Срок изготовления</td><td><input id="p-srok" value="21–30 рабочих дней после утверждения проекта"></td></tr>
+          <tr><td>Замер</td><td><input id="p-zamer" value="бесплатно, приезжаем в течение 1–2 дней"></td></tr>
+          <tr><td>Наличие</td><td><input id="p-nal" value="готовые столешницы и фурнитура — в наличии, мебель делаем под заказ"></td></tr>
+        </table>
+        <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:14px">
+          <button class="btn" id="p-save" type="button">Сохранить в таблицу и спросить агента</button>
+          <button class="btn ghost" id="p-reset" type="button">Вернуть демо-прайс</button>
+        </div>
+        <div id="p-status" class="note" style="margin-top:10px"></div>
+      </div>
+      <div class="card">
+        <h3>Что здесь проверяется</h3>
+        <ul>
+          <li>цифры ответа берутся из таблицы, а не из кода;</li>
+          <li>после «Сохранить» агент сам отвечает по новой цене;</li>
+          <li>«Вернуть демо-прайс» откатывает всё обратно.</li>
+        </ul>
+        <p class="note" style="margin-top:12px">Попробуйте: поставить 60 000 — и спросить «сколько стоит кухня 3 метра». Агент должен ответить 180 000 ₽.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 7. Заявка сразу в CRM -->
+  <div class="pane" data-pane="7">
+    <div class="grid g2">
+      <div class="card">
+        <h3>Заявка → сделка в CRM</h3>
+        <p class="note" style="margin-bottom:10px">Как только клиент оставил заявку, агент создаёт сделку в amoCRM или Битрикс24. Заполните поля — агент заведёт сделку и покажет, что именно отправил в CRM.</p>
+        <form id="crmform" class="leadform" autocomplete="off">
+          <input class="field" id="c-name" placeholder="Имя клиента" maxlength="80" required>
+          <input class="field" id="c-contact" placeholder="Телефон или Telegram" maxlength="80" required>
+          <input class="field" id="c-need" placeholder="Что нужно: «Кухня 3 метра, до Нового года»" maxlength="160">
+          <input class="field" id="c-sum" placeholder="Сумма сделки, ₽ (необязательно)" inputmode="numeric" maxlength="12">
+          <label class="consent"><input type="checkbox" required> <span>Согласен на обработку персональных данных — <a href="politika.html" target="_blank" rel="noopener">политика конфиденциальности</a></span></label>
+          <div class="full" style="display:flex;gap:10px;flex-wrap:wrap">
+            <button class="btn" type="submit">Создать сделку</button>
+            <button class="btn ghost" type="button" id="crm-reset">Очистить демо-воронку</button>
+          </div>
+        </form>
+        <div id="crm-status" class="note" style="margin-top:10px"></div>
+        <pre class="pre light" id="crm-board" style="margin-top:12px">Воронка пуста. Создайте первую сделку — она появится здесь на этапе «Новая заявка».</pre>
+      </div>
+      <div class="card">
+        <h3>Что уходит в CRM</h3>
+        <p class="note" style="margin-bottom:10px">Карточка сделки, какой её увидит менеджер:</p>
+        <pre class="pre light" id="crm-card">Создайте сделку — здесь появится карточка.</pre>
+        <p class="note" style="margin:12px 0 4px">Запрос, который агент отправляет в amoCRM API (Битрикс24 — аналогично, через crm.lead.add):</p>
+        <pre class="pre" id="crm-hook">…</pre>
+      </div>
+    </div>
+  </div>
+
+  <!-- 8. База знаний -->
+  <div class="pane" data-pane="8">
+    <div class="grid g2">
+      <div class="card">
+        <h3>База знаний из ваших документов</h3>
+        <p class="note" style="margin-bottom:10px">Вставьте текст прайса, регламента, скрипта продаж или страницы сайта — агент будет отвечать по нему и ссылаться на источник. До 5 документов, до 6 000 знаков каждый.</p>
+        <input class="field" id="kb-title" placeholder="Название документа" value="Памятка «Доставка и гарантия»" maxlength="80" style="margin-bottom:8px">
+        <textarea class="field" id="kb-text" rows="7" maxlength="6000" placeholder="Вставьте сюда текст документа…"></textarea>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:12px">
+          <button class="btn" id="kb-save" type="button">Загрузить в базу знаний</button>
+          <button class="btn ghost" id="kb-sample" type="button">Вставить пример</button>
+          <button class="btn ghost" id="kb-reset" type="button">Очистить базу</button>
+        </div>
+        <div id="kb-status" class="note" style="margin-top:10px"></div>
+        <pre class="pre light" id="kb-docs" style="margin-top:12px">Документов в базе пока нет.</pre>
+      </div>
+      <div class="card">
+        <h3>Спросите агента по документу</h3>
+        <p class="note" style="margin-bottom:10px">Вопрос должен быть про то, что написано в документе. Агент ответит по тексту и покажет фрагмент, из которого взял ответ.</p>
+        <div class="frow">
+          <input class="field full" id="kb-q" placeholder="Например: сколько стоит доставка за город?" maxlength="200">
+          <div class="full" style="display:flex;gap:10px;flex-wrap:wrap">
+            <button class="btn" id="kb-ask" type="button">Спросить</button>
+            <button class="btn ghost" id="kb-q2" type="button">Про гарантию</button>
+          </div>
+        </div>
+        <pre class="pre light" id="kb-answer" style="margin-top:12px">Загрузите документ и задайте вопрос — здесь появится ответ и ссылка на источник.</pre>
+      </div>
+    </div>
+  </div>
+
+  <!-- 9. Возврат старых клиентов -->
+  <div class="pane" data-pane="9">
+    <div class="grid g2">
+      <div class="card">
+        <h3>Клиенты, которые давно не возвращались</h3>
+        <p class="note" style="margin-bottom:10px">Демо-база из 5 клиентов: кто, что покупал и когда. Нажмите «Запустить кампанию возврата» — агент напишет каждому лично, подставив имя, покупку и ваш текущий прайс.</p>
+        <pre class="pre light" id="wb-list">Загружаем клиентов…</pre>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:12px">
+          <button class="btn" id="wb-run" type="button">Запустить кампанию возврата</button>
+          <button class="btn ghost" id="wb-reset" type="button">Сбросить кампанию</button>
+        </div>
+        <div id="wb-status" class="note" style="margin-top:10px"></div>
+      </div>
+      <div class="card">
+        <h3>Сообщения, которые напишет агент</h3>
+        <p class="note" style="margin-bottom:10px">В демо сообщения никому не отправляются — это образец рассылки, которую агент отправит из вашего MAX или Telegram.</p>
+        <pre class="pre light" id="wb-msgs">Нажмите «Запустить кампанию возврата» — здесь появятся персональные сообщения.</pre>
+      </div>
+    </div>
+  </div>
+
+  <!-- 10. Голосовой модуль -->
+  <div class="pane" data-pane="10">
+    <div class="grid g2">
+      <div class="card">
+        <h3>Звонок → голосовой агент</h3>
+        <p class="note" style="margin-bottom:10px">Смоделируйте звонок: агент ответит по прайсу, запишет на замер и посчитает стоимость минуты по рыночной ставке. В демо звонок учебный — в расписание стенда он не попадает.</p>
+        <div class="frow">
+          <input class="field" id="v-phone" value="+7 914 000-11-22" maxlength="40" placeholder="Телефон клиента">
+          <input class="field" id="v-q" value="Сколько стоит кухня 3 метра?" maxlength="200" placeholder="Вопрос голосом">
+          <div class="full"><button class="btn" id="v-run" type="button">Смоделировать звонок</button></div>
+        </div>
+        <pre class="pre light" id="v-transcript" style="margin-top:12px">Нажмите кнопку — появится расшифровка разговора.</pre>
+        <pre class="pre" id="v-cost" style="margin-top:12px">Стоимость звонка появится здесь.</pre>
+      </div>
+      <div class="card">
+        <h3>Сколько стоит минута: рынок РФ</h3>
+        <table class="ptbl">
+          <tr><td>Шаблонный обзвон роботом</td><td>от 0,21 ₽/мин</td></tr>
+          <tr><td>Готовый сервис (обзор)</td><td>1,5–3 ₽/мин</td></tr>
+          <tr><td>Tomoru</td><td>от 6 ₽/мин</td></tr>
+          <tr><td>Мелион</td><td>5 / 8 / 14,5 ₽ за разговор</td></tr>
+          <tr><td>AI-бот (обзор рынка)</td><td>до 14 ₽/мин</td></tr>
+        </table>
+        <p class="note" style="margin-top:10px">Коридор рынка РФ: от 0,21 до 14 ₽/мин. Для расчёта в демо берём 6 ₽/мин — нижнюю границу диалоговых роботов. Телефонию не поднимаем сами: подключаем как партнёрский модуль. Источники: 1iaia.com, melion.pro, tomoru.ru, secret-agents.ru — разбор в <a href="otchet" target="_blank" rel="noopener">открытом отчёте о рынке</a>.</p>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section id="case"><div class="wrap">
+  <h2>Как это выглядит в жизни</h2>
+  <p class="sub">Типовой сценарий у мебельного салона. Это пример, а не отчёт клиента: цены — из прайса демо-салона, ответы агента — учебные.</p>
+  <div class="card">
+    <ol class="story">
+      <li><b>21:40, четверг.</b> Клиент пишет в MAX: «Сколько стоит кухня 3 метра?»</li>
+      <li><b>21:40.</b> Агент отвечает по прайсу: кухня от 45 000 ₽ за погонный метр, значит 3 метра — от 135 000 ₽; замер бесплатный; город — бесплатно от 30 000 ₽, за город 50 ₽/км.</li>
+      <li><b>21:43.</b> Клиент выбирает время замера. Агент фиксирует имя, телефон и адрес, присылает подтверждение.</li>
+      <li><b>21:44.</b> В CRM появляется сделка «Кухня 3 метра, до Нового года» на 135 000 ₽ на этапе «Новая заявка».</li>
+      <li><b>Утром.</b> Менеджер видит готовую сделку с номером телефона и временем замера — ему не нужно ничего перенабирать из переписки.</li>
+      <li><b>Вечером.</b> Владельцу приходит сводка: сколько диалогов, сколько заявок, какие вопросы задавали чаще всего.</li>
+    </ol>
+    <p class="note" style="margin-top:12px">Повторить это на стенде: вкладки 1, 2, 6 и 7 в разделе «Проверьте каждый пункт сами» выше.</p>
+  </div>
+</div></section>
+
+<section id="faq" style="background:#fff;border-top:1px solid var(--line)"><div class="wrap">
+  <h2>Частые вопросы</h2>
+  <p class="sub">Коротко о том, что чаще всего спрашивают до старта.</p>
+  <div class="faq">
+    <details><summary>Что, если агент ошибётся или наговорит лишнего клиенту?</summary>
+      <p>Агент отвечает только по вашим данным: прайсу, срокам, наличию и базе знаний. Если ответа в них нет — он не придумывает, а зовёт менеджера и передаёт диалог ему. Каждый ответ виден в таблице, а в первые недели мы смотрим переписки вместе с вами и правим формулировки.</p></details>
+    <details><summary>Нужно ли менять сайт, CRM или номер телефона?</summary>
+      <p>Нет. Агент подключается к тому, что уже есть: Telegram, MAX или виджет на сайте; заявки можно писать в таблицу или создавать сделки в amoCRM и Битрикс24. Сайт и номер остаются вашими.</p></details>
+    <details><summary>Клиент спросит то, чего нет в прайсе. Что тогда?</summary>
+      <p>Агент скажет, что уточнит у менеджера, и передаст заявку с вопросом. Цены и сроки он выдумывать не будет — это заложено в правилах сценария.</p></details>
+    <details><summary>Сколько занимает запуск?</summary>
+      <p>Пилот одного сценария — 10 рабочих дней: диагностика, подключение канала, наполнение прайсом и базой знаний, проверка на реальных обращениях. Проект из 2–5 сценариев — до 4 недель.</p></details>
+    <details><summary>Что входит в сопровождение 10 000 ₽/мес?</summary>
+      <p>Правки прайса и ответов, доработка формулировок, новые сценарии по вашему запросу и отчёт раз в месяц: сколько диалогов, заявок и какие вопросы задают чаще всего.</p></details>
+    <details><summary>Кому принадлежат доступы и данные?</summary>
+      <p>Вам. Агент работает в вашем аккаунте мессенджера и вашей CRM, таблица заявок — ваша. При прекращении работы данные остаются у вас.</p></details>
+  </div>
+
+  <h2 style="margin-top:40px">Связаться</h2>
+  <p class="sub">Напишите в удобный мессенджер или оставьте заявку на сайте — она сразу придёт в Telegram и MAX.</p>
+  <div class="contact-grid">
+    <div class="card"><h3>Telegram</h3><p class="note">Чат: <a href="https://t.me/druzh_hermes_bot" target="_blank" rel="noopener">@druzh_hermes_bot</a></p><p style="margin:14px 0 0"><a class="btn sm" href="https://t.me/druzh_hermes_bot" target="_blank" rel="noopener">Написать в Telegram</a></p></div>
+    <div class="card"><h3>MAX</h3><p class="note">Чат: <a href="https://max.ru/se1000013146_bot" target="_blank" rel="noopener">@se1000013146_bot</a></p><p style="margin:14px 0 0"><a class="btn sm" href="https://max.ru/se1000013146_bot" target="_blank" rel="noopener">Написать в MAX</a></p></div>
+    <div class="card"><h3>Форма на сайте</h3><p class="note">Описание задачи и контакт — <a href="#lead-form">форма заявки</a>. Все заявки видны в <a href="zayavki" target="_blank" rel="noopener">таблице</a>.</p></div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <div>CONNECTOR — АГЕНТ · демо-стенд агентства внедрения ИИ-агентов. Цены и сроки — из прайса агентства; ответы демо-агента — учебный пример для мебельного салона.</div>
+  <div>Telegram: <a href="https://t.me/druzh_hermes_bot" target="_blank" rel="noopener">@druzh_hermes_bot</a> · MAX: <a href="https://max.ru/se1000013146_bot" target="_blank" rel="noopener">@se1000013146_bot</a></div>
+  <div style="margin-top:6px"><a href="politika.html">Политика конфиденциальности</a> · <a href="oferta.html">Договор-оферта и оплата</a> · <a href="otchet" target="_blank" rel="noopener">Открытый отчёт: рынок РФ и зарубеж</a> · <a href="zayavki">Лист заявок</a></div>
+</div></footer>
+
+<script>
+(function(){
+  function fmt(n){ return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ' '); }
+  function q(sel, root){ return Array.prototype.slice.call((root||document).querySelectorAll(sel)); }
+
+  // ---------- калькулятор ----------
+  var boxes = q('.sc');
+  var cnt = document.getElementById('cnt'), total = document.getElementById('total'), detail = document.getElementById('detail');
+  function calc(){
+    var n = boxes.filter(function(b){return b.checked;}).length;
+    cnt.textContent = n;
+    if(!n){ total.textContent = '—'; detail.textContent = 'Отметьте сценарии слева'; return; }
+    var sum = 60000 + (n - 1) * 45000;
+    total.textContent = fmt(sum) + ' ₽';
+    detail.textContent = n === 1
+      ? 'Один сценарий — это пилот за 10 рабочих дней. Плюс сопровождение 10 000 ₽/мес.'
+      : 'Сценариев: ' + n + ' — это проект до 4 недель. Плюс сопровождение 10 000 ₽/мес.';
+    window.__calc = sum;
+  }
+  boxes.forEach(function(b){ b.addEventListener('change', calc); });
+
+  // ---------- табы демо ----------
+  var tabBtns = q('.tab[data-tab]');
+  var panes = q('.pane');
+  function showTab(n){
+    n = String(n);
+    tabBtns.forEach(function(b){ b.classList.toggle('on', b.getAttribute('data-tab') === n); });
+    panes.forEach(function(p){ p.classList.toggle('on', p.getAttribute('data-pane') === n); });
+    if(n === '2' && !window.__slotsLoaded){ loadSlots(); }
+    if(n === '6' && !window.__priceLoaded){ loadPrice(); }
+    if(n === '7' && !window.__crmLoaded){ loadCrm(); }
+    if(n === '8' && !window.__kbLoaded){ loadKb(); }
+    if(n === '9' && !window.__wbLoaded){ loadWb(); }
+    if(n === '4'){ window.__digestDirty = true; }
+  }
+  tabBtns.forEach(function(b){
+    b.addEventListener('click', function(){ showTab(b.getAttribute('data-tab')); });
+  });
+  q('.linkbtn').forEach(function(b){
+    b.addEventListener('click', function(){
+      showTab(b.getAttribute('data-tab'));
+      var y = document.getElementById('demo').getBoundingClientRect().top + window.pageYOffset - 10;
+      window.scrollTo({top: y, behavior: 'smooth'});
+    });
+  });
+
+  // ---------- 1. демо-агент ----------
+  var log = document.getElementById('log'), form = document.getElementById('chat-form'), inp = document.getElementById('chat-in');
+  var history = [];
+  function add(cls, text){
+    var d = document.createElement('div'); d.className = 'msg ' + cls; d.textContent = text;
+    log.appendChild(d); log.scrollTop = log.scrollHeight; return d;
+  }
+  function ask(text){
+    if(text == null) return;
+    text = String(text).trim(); if(!text) return;
+    add('me', text); history.push({role:'user', content:text});
+    inp.value = '';
+    var wait = add('bot', '…');
+    fetch('api/chat', {method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify({messages: history.slice(-12)})})
+      .then(function(r){ return r.json(); })
+      .then(function(j){
+        var a = (j && j.reply) ? j.reply : 'Не получилось ответить, попробуйте ещё раз.';
+        wait.className = 'msg bot'; wait.textContent = a; history.push({role:'assistant', content:a});
+        log.scrollTop = log.scrollHeight;
+      })
+      .catch(function(){ wait.className = 'msg err'; wait.textContent = 'Связь с агентом потеряна. Проверьте, что сервер запущен.'; });
+  }
+  form.addEventListener('submit', function(e){ e.preventDefault(); ask(inp.value); });
+  q('.chip').forEach(function(c){
+    c.addEventListener('click', function(){ ask(c.getAttribute('data-q')); });
+  });
+  window.__ask = ask;
+
+  // ---------- 2. запись на замер ----------
+  var slotsBox = document.getElementById('slots'), bStatus = document.getElementById('b-status'), bConfirm = document.getElementById('b-confirm');
+  var chosenSlot = null;
+  function renderSlots(slots){
+    chosenSlot = null;
+    slotsBox.innerHTML = '';
+    slots.forEach(function(s){
+      var b = document.createElement('button');
+      b.type = 'button'; b.className = 'slot'; b.textContent = s['подпись']; b.disabled = !!s['занято'];
+      b.addEventListener('click', function(){
+        chosenSlot = s['код'];
+        Array.prototype.forEach.call(slotsBox.children, function(c){ c.classList.remove('on'); });
+        b.classList.add('on');
+      });
+      slotsBox.appendChild(b);
+    });
+  }
+  function loadSlots(){
+    window.__slotsLoaded = true;
+    fetch('api/slots').then(function(r){ return r.json(); }).then(function(j){ renderSlots(j.slots || []); })
+      .catch(function(){ slotsBox.textContent = 'Не удалось загрузить время.'; });
+  }
+  var bookform = document.getElementById('bookform');
+  bookform.addEventListener('submit', function(e){
+    e.preventDefault();
+    if(!chosenSlot){ bStatus.textContent = 'Сначала выберите время из списка.'; return; }
+    bStatus.textContent = 'Записываем…';
+    var body = {slot: chosenSlot,
+                name: document.getElementById('b-name').value.trim(),
+                phone: document.getElementById('b-phone').value.trim(),
+                address: document.getElementById('b-addr').value.trim()};
+    fetch('api/booking', {method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify(body)})
+      .then(function(r){ return r.json().then(function(j){ return {ok:r.ok, j:j}; }); })
+      .then(function(res){
+        if(!res.ok || !res.j.id){
+          bStatus.textContent = 'Не получилось: ' + (res.j && res.j.error || 'ошибка');
+          if(res.j && res.j.slots){ renderSlots(res.j.slots); }
+          return;
+        }
+        bStatus.textContent = 'Запись №' + res.j.id + ' создана на ' + res.j['подпись'] + '. Время больше не свободно.';
+        bConfirm.textContent = res.j['подтверждение'];
+        if(res.j.slots){ renderSlots(res.j.slots); }
+        bookform.reset();
+      })
+      .catch(function(){ bStatus.textContent = 'Сервер не отвечает. Попробуйте позже.'; });
+  });
+
+  // ---------- 3. заявка менеджеру ----------
+  var lf = document.getElementById('leadform'), st = document.getElementById('lead-status'), mcard = document.getElementById('manager-card');
+  lf.addEventListener('submit', function(e){
+    e.preventDefault();
+    var body = {name: document.getElementById('l-name').value.trim(),
+                contact: document.getElementById('l-contact').value.trim(),
+                text: document.getElementById('l-text').value.trim()};
+    st.textContent = 'Отправляем…';
+    fetch('api/lead', {method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify(body)})
+      .then(function(r){ return r.json().then(function(j){ return {ok:r.ok, j:j}; }); })
+      .then(function(res){
+        if(!res.ok || !res.j.id){ st.textContent = 'Не удалось отправить: ' + (res.j && res.j.error || 'ошибка'); return; }
+        var ok = document.createElement('div'); ok.className = 'ok';
+        ok.textContent = 'Заявка №' + res.j.id + ' принята. Она уже в таблице заявок — откройте ссылку выше.';
+        st.textContent = ''; st.appendChild(ok);
+        if(res.j['карточка']){ mcard.textContent = res.j['карточка']; }
+        lf.reset();
+      })
+      .catch(function(){ st.textContent = 'Сервер не отвечает. Попробуйте позже.'; });
+  });
+
+  // ---------- 4. сводка и напоминание ----------
+  var dBtn = document.getElementById('d-btn'), dPre = document.getElementById('digest'), rPre = document.getElementById('reminder');
+  dBtn.addEventListener('click', function(){
+    dPre.textContent = 'Считаем…';
+    fetch('api/digest').then(function(r){ return r.json(); }).then(function(j){
+      dPre.textContent = j.text || 'Пусто';
+      rPre.textContent = j['напоминание'] || '';
+    }).catch(function(){ dPre.textContent = 'Сервер не отвечает.'; });
+  });
+
+  // ---------- 5. каналы ----------
+  var chans = [
+    {name: 'MAX · агент «Демо Кухни»', msgs: [
+      ['them', 'Здравствуйте! Сколько стоит кухня 3 метра?'],
+      ['us', 'Здравствуйте! Кухня на заказ — от 45 000 ₽ за погонный метр, значит 3 метра — от 135 000 ₽. Замер бесплатный. Записать вас на замер?'],
+      ['them', 'Давайте в четверг в 12:00'],
+      ['us', 'Отлично, записала: четверг, 12:00, бесплатный замер. Напишите, пожалуйста, адрес и телефон.']
+    ]},
+    {name: 'Telegram · @demo_kuhni_bot', msgs: [
+      ['them', 'Здравствуйте! Сколько стоит кухня 3 метра?'],
+      ['us', 'Кухня на заказ — от 45 000 ₽ за погонный метр, значит 3 метра — от 135 000 ₽. Замер бесплатный. Записать вас на замер?'],
+      ['them', 'Давайте в четверг в 12:00'],
+      ['us', 'Записала: четверг, 12:00, бесплатный замер. Напишите адрес и телефон — передам мастеру.']
+    ]},
+    {name: 'Онлайн-чат на сайте · Демо Кухни', msgs: [
+      ['them', 'Сколько стоит кухня 3 метра?'],
+      ['us', 'Кухня на заказ — от 45 000 ₽ за погонный метр, значит 3 метра — от 135 000 ₽. Замер бесплатный. Записать вас?'],
+      ['them', 'Давайте в четверг в 12:00'],
+      ['us', 'Записала на четверг, 12:00. Оставьте адрес и телефон — мастер приедет.']
+    ]}
+  ];
+  var skinBox = document.getElementById('skin'), skinLog = document.getElementById('skin-log'), skinName = document.getElementById('skin-name');
+  function renderChan(i){
+    var c = chans[i];
+    skinBox.className = 'skin ' + ['max', 'tg', 'site'][i];
+    skinName.textContent = c.name;
+    skinLog.innerHTML = '';
+    c.msgs.forEach(function(m){
+      var d = document.createElement('div'); d.className = 'b ' + m[0]; d.textContent = m[1];
+      skinLog.appendChild(d);
+    });
+  }
+  q('#chansw .tab').forEach(function(b){
+    b.addEventListener('click', function(){
+      q('#chansw .tab').forEach(function(x){ x.classList.remove('on'); });
+      b.classList.add('on');
+      renderChan(['max', 'tg', 'site'].indexOf(b.getAttribute('data-ch')));
+    });
+  });
+  renderChan(0);
+
+  // ---------- 6. прайс из таблицы ----------
+  var pStatus = document.getElementById('p-status');
+  function el(id){ return document.getElementById(id); }
+  function loadPrice(){
+    window.__priceLoaded = true;
+    fetch('api/price').then(function(r){ return r.json(); }).then(fillPrice).catch(function(){});
+  }
+  function fillPrice(j){
+    if(!j || !j.price) return;
+    var p = j.price;
+    el('p-kuhnya').value = p['кухня'];
+    el('p-shkaf').value = p['шкаф'];
+    el('p-stol').value = p['столешница'];
+    el('p-srok').value = p['срок'];
+    el('p-zamer').value = p['замер'];
+    el('p-nal').value = p['наличие'];
+  }
+  function savePrice(reset){
+    var body = reset ? {reset: true} : {price: {
+      'кухня': el('p-kuhnya').value, 'шкаф': el('p-shkaf').value, 'столешница': el('p-stol').value,
+      'срок': el('p-srok').value, 'замер': el('p-zamer').value, 'наличие': el('p-nal').value}};
+    pStatus.textContent = 'Сохраняем…';
+    fetch('api/price', {method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify(body)})
+      .then(function(r){ return r.json().then(function(j){ return {ok:r.ok, j:j}; }); })
+      .then(function(res){
+        if(!res.ok){ pStatus.textContent = 'Не сохранилось: ' + (res.j && res.j.error || 'ошибка'); return; }
+        fillPrice(res.j);
+        if(reset){ pStatus.textContent = 'Демо-прайс возвращён.'; return; }
+        var was = res.j['изменено'] || [];
+        pStatus.textContent = 'Сохранили' + (was.length ? ': ' + was.join(', ') : ' (без изменений)') + '. Сейчас спросим агента про кухню 3 метра.';
+        showTab('1');
+        var y = document.getElementById('demo').getBoundingClientRect().top + window.pageYOffset - 10;
+        window.scrollTo({top: y, behavior: 'smooth'});
+        setTimeout(function(){ ask('Сколько стоит кухня 3 метра?'); }, 400);
+      })
+      .catch(function(){ pStatus.textContent = 'Сервер не отвечает.'; });
+  }
+  el('p-save').addEventListener('click', function(){ savePrice(false); });
+  el('p-reset').addEventListener('click', function(){ savePrice(true); });
+
+  // ---------- 7. CRM: заявка → сделка ----------
+  function postJson(path, body){
+    return fetch(path, {method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify(body)})
+      .then(function(r){ return r.json().then(function(j){ return {ok:r.ok, j:j}; }); });
+  }
+  function renderCrmBoard(j){
+    var stages = j['этапы'] || [], b = j['воронка'] || {};
+    var lines = stages.map(function(s){
+      var arr = b[s] || [];
+      var txt = arr.length ? arr.map(function(d){
+        return '№' + d.id + ' ' + d.имя + ' — ' + (d.сумма ? fmt(d.сумма) + ' ₽' : 'сумма уточняется');
+      }).join('; ') : 'пусто';
+      return s + ' (' + arr.length + '): ' + txt;
+    });
+    el('crm-board').textContent = lines.join('\n');
+  }
+  function loadCrm(){
+    window.__crmLoaded = true;
+    fetch('api/crm').then(function(r){ return r.json(); }).then(renderCrmBoard).catch(function(){});
+  }
+  var crmForm = el('crmform');
+  crmForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    el('crm-status').textContent = 'Отправляем в CRM…';
+    postJson('api/crm', {name: el('c-name').value, contact: el('c-contact').value,
+      need: el('c-need').value, 'сумма': el('c-sum').value}).then(function(res){
+      if(!res.ok){ el('crm-status').textContent = 'Не создалось: ' + ((res.j && res.j.error) || 'ошибка'); return; }
+      el('crm-card').textContent = res.j['карточка'];
+      el('crm-hook').textContent = JSON.stringify(res.j['вебхук'], null, 1);
+      renderCrmBoard(res.j);
+      el('crm-status').textContent = 'Сделка №' + res.j.id + ' создана на этапе «Новая заявка» — менеджер увидит её в CRM сразу.';
+      crmForm.reset();
+    }).catch(function(){ el('crm-status').textContent = 'Сервер не отвечает.'; });
+  });
+  el('crm-reset').addEventListener('click', function(){
+    postJson('api/crm', {reset:true}).then(function(res){
+      if(!res.ok) return;
+      renderCrmBoard(res.j);
+      el('crm-card').textContent = 'Создайте сделку — здесь появится карточка.';
+      el('crm-hook').textContent = '…';
+      el('crm-status').textContent = 'Демо-воронка очищена.';
+    }).catch(function(){});
+  });
+
+  // ---------- 8. база знаний ----------
+  var KB_SAMPLE = 'Доставка по городу — бесплатно при заказе от 30 000 ₽.\nДоставка за город — 50 ₽ за километр от города.\nПодъём мебели без лифта — 350 ₽ за этаж.\nГарантия на корпус и фурнитуру — 24 месяца, на фасады — 18 месяцев.\nСборка после доставки — бесплатно, в день доставки.\nПовторный замер при изменении проекта — бесплатно.';
+  function renderKbDocs(j){
+    var docs = (j && j['документы']) || [];
+    if(!docs.length){ el('kb-docs').textContent = 'Документов в базе пока нет.'; return; }
+    el('kb-docs').textContent = docs.map(function(d, i){
+      return (i + 1) + '. ' + d['название'] + ' — ' + d['знаков'] + ' знаков, ' + d['фрагментов'] + ' фрагм., загружен ' + d['добавлен'];
+    }).join('\n');
+  }
+  function loadKb(){
+    window.__kbLoaded = true;
+    fetch('api/kb').then(function(r){ return r.json(); }).then(renderKbDocs).catch(function(){});
+  }
+  el('kb-sample').addEventListener('click', function(){
+    el('kb-text').value = KB_SAMPLE;
+    el('kb-status').textContent = 'Пример вставлен — нажмите «Загрузить в базу знаний».';
+  });
+  el('kb-save').addEventListener('click', function(){
+    el('kb-status').textContent = 'Загружаем…';
+    postJson('api/kb', {'название': el('kb-title').value, 'текст': el('kb-text').value}).then(function(res){
+      if(!res.ok){ el('kb-status').textContent = 'Не загрузилось: ' + ((res.j && res.j.error) || 'ошибка'); return; }
+      renderKbDocs(res.j);
+      el('kb-status').textContent = 'Документ «' + res.j['документ']['название'] + '» в базе: ' + res.j['документ']['фрагментов'] + ' фрагм. Теперь спросите агента справа.';
+    }).catch(function(){ el('kb-status').textContent = 'Сервер не отвечает.'; });
+  });
+  el('kb-reset').addEventListener('click', function(){
+    postJson('api/kb', {reset:true}).then(function(res){
+      if(!res.ok) return;
+      renderKbDocs(res.j);
+      el('kb-answer').textContent = 'Загрузите документ и задайте вопрос — здесь появится ответ и ссылка на источник.';
+      el('kb-status').textContent = 'База знаний очищена.';
+    }).catch(function(){});
+  });
+  function kbAsk(text){
+    var qq = String(text || el('kb-q').value || '').trim();
+    if(!qq){ el('kb-status').textContent = 'Напишите вопрос.'; return; }
+    el('kb-q').value = qq;
+    el('kb-answer').textContent = 'Ищем по документам…';
+    postJson('api/kb/ask', {'вопрос': qq}).then(function(res){
+      if(!res.ok){ el('kb-answer').textContent = 'Не получилось: ' + ((res.j && res.j.error) || 'ошибка'); return; }
+      var j = res.j;
+      var out = 'Вопрос: ' + qq + '\n\nОтвет: ' + j['ответ'];
+      if(j['источник']){
+        out += '\n\nИсточник: «' + j['источник'] + '», фрагмент (совпадений: ' + j['совпадений'] + '):\n' + j['фрагмент'];
+      }
+      out += '\n\n' + (j['llm'] ? 'Ответ сформулирован ИИ по тексту документа.' : 'Ответ собран по тексту документа без ИИ.');
+      el('kb-answer').textContent = out;
+    }).catch(function(){ el('kb-answer').textContent = 'Сервер не отвечает.'; });
+  }
+  el('kb-ask').addEventListener('click', function(){ kbAsk(); });
+  el('kb-q').addEventListener('keydown', function(e){ if(e.key === 'Enter'){ kbAsk(); } });
+  el('kb-q2').addEventListener('click', function(){ kbAsk('Какая гарантия на мебель?'); });
+
+  // ---------- 9. возврат клиентов ----------
+  function renderWbList(j){
+    var cs = (j && j['клиенты']) || [];
+    el('wb-list').textContent = cs.map(function(c){
+      return '• ' + c['имя'] + ', ' + c['телефон'] + ' — ' + c['покупала'] + ', покупка ' + c['дата'] + ' (' + c['дней_назад'] + ' дн. назад)';
+    }).join('\n');
+  }
+  function renderWbMsgs(camp){
+    if(!camp || !camp['сообщения']){
+      el('wb-msgs').textContent = 'Нажмите «Запустить кампанию возврата» — здесь появятся персональные сообщения.';
+      return;
+    }
+    el('wb-msgs').textContent = camp['сообщения'].map(function(m, i){
+      return (i + 1) + '. ' + m['клиент'] + ' (' + m['телефон'] + '), ' + m['статус'] + ':\n' + m['текст'];
+    }).join('\n\n') + '\n\n' + camp['итог'];
+  }
+  function loadWb(){
+    window.__wbLoaded = true;
+    fetch('api/winback').then(function(r){ return r.json(); }).then(function(j){
+      renderWbList(j); renderWbMsgs(j['кампания']);
+    }).catch(function(){});
+  }
+  el('wb-run').addEventListener('click', function(){
+    el('wb-status').textContent = 'Агент пишет сообщения…';
+    postJson('api/winback', {'запустить': true}).then(function(res){
+      if(!res.ok){ el('wb-status').textContent = 'Не получилось: ' + ((res.j && res.j.error) || 'ошибка'); return; }
+      var c = res.j['кампания'];
+      renderWbMsgs(c);
+      el('wb-status').textContent = 'Готово: ' + c['клиентов'] + ' персональных сообщений, ' + c['время'] + ', канал ' + c['канал'] + '.';
+    }).catch(function(){ el('wb-status').textContent = 'Сервер не отвечает.'; });
+  });
+  el('wb-reset').addEventListener('click', function(){
+    postJson('api/winback', {reset:true}).then(function(res){
+      if(!res.ok) return;
+      renderWbMsgs(null);
+      el('wb-status').textContent = 'Кампания сброшена.';
+    }).catch(function(){});
+  });
+
+  // ---------- 10. голосовой модуль ----------
+  el('v-run').addEventListener('click', function(){
+    el('v-transcript').textContent = 'Соединяем…';
+    postJson('api/voice/call', {phone: el('v-phone').value, question: el('v-q').value}).then(function(res){
+      if(!res.ok){ el('v-transcript').textContent = 'Не получилось: ' + ((res.j && res.j.error) || 'ошибка'); return; }
+      var c = res.j['звонок'];
+      el('v-transcript').textContent = 'Звонок с ' + c['телефон'] + ', длительность ' + c['длительность'] + ' (' + c['секунд'] + ' с):\n\n' +
+        c['транскрипт'].map(function(x){ return (x['роль'] === 'клиент' ? 'Клиент: ' : 'Агент: ') + x['текст']; }).join('\n') +
+        '\n\n' + c['итог'];
+      el('v-cost').textContent = 'Стоимость звонка: ' + c['формула'] +
+        '\nСтавка для расчёта: ' + c['ставка'] + ' ₽/мин (рынок РФ: от 0,21 до 14 ₽/мин).' +
+        '\nИтог: ' + String(c['стоимость']).replace('.', ',') + ' ₽ за ' + c['длительность'] + ' разговора.';
+    }).catch(function(){ el('v-transcript').textContent = 'Сервер не отвечает.'; });
+  });
+  // ---------- окупаемость ----------
+  function pbNum(id){ var v = (el(id) && el(id).value || '').replace(/[^0-9.,]/g, '').replace(',', '.'); var n = parseFloat(v); return isNaN(n) || n < 0 ? 0 : n; }
+  function pbCalc(){
+    var a = pbNum('pb-a'), c = pbNum('pb-c'), x = pbNum('pb-x'), y = pbNum('pb-y'), m = pbNum('pb-m');
+    if (x > 100) x = 100; if (y > 100) y = 100; if (m > 100) m = 100;
+    var missed = a * x / 100, back = missed * y / 100, rev = back * c, prof = rev * m / 100, cost = 10000 + 60000 / 12;
+    el('pb-leads').textContent = fmt(Math.round(back)) + ' из ' + fmt(Math.round(missed)) + ' потерянных';
+    el('pb-profit').textContent = 'Прибыль: ' + fmt(Math.round(prof)) + ' ₽/мес';
+    if (prof <= 0) {
+      el('pb-when').textContent = 'При таких числах прибыль нулевая — окупаемость не считается.';
+    } else {
+      var days = cost / prof * 30;
+      el('pb-when').textContent = days < 1 ? 'Окупается меньше чем за день: 15 000 ₽ расхода возвращаются первой же заявкой.' :
+        (days < 30 ? 'Окупится за ' + String(Math.round(days * 10) / 10).replace('.', ',') + ' дн. при расходе 15 000 ₽/мес.' :
+          'Окупится за ' + Math.round(days) + ' дн. (около ' + String(Math.round(days / 30 * 10) / 10).replace('.', ',') + ' мес.).');
+    }
+    el('pb-formula').textContent = 'Формула: ' + fmt(Math.round(missed)) + ' × ' + String(y).replace('.', ',') + '% = ' +
+      String(Math.round(back * 10) / 10).replace('.', ',') + ' заявок; × ' + fmt(Math.round(c)) + ' ₽ × ' + String(m).replace('.', ',') +
+      '% = ' + fmt(Math.round(prof)) + ' ₽/мес прибыли; 15 000 ₽ ÷ прибыль × 30 дн. = ' +
+      (prof > 0 ? (Math.round(cost / prof * 30 * 10) / 10).toString().replace('.', ',') + ' дн.' : '—') +
+      ' Допущения: заявки считаются только из тех обращений, что сейчас теряются; конверсия и маржа — ваши оценки.';
+  }
+  ['pb-a','pb-c','pb-x','pb-y','pb-m'].forEach(function(id){ if (el(id)) el(id).addEventListener('input', pbCalc); });
+  pbCalc();
+
+})();
+</script>
+</body>
+</html>
